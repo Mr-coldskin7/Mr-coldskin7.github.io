@@ -2,7 +2,7 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.
+description: 我的 GitHub 主页与项目。
 nav: true
 nav_order: 4
 ---
@@ -12,8 +12,19 @@ nav_order: 4
 ## GitHub users
 
 <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
+  {% comment %}
+    Inline instead of repository/repo_user.liquid so the card can pass
+    hide_rank=true (no letter grade). locale=cn: the stats service has no "zh".
+  {% endcomment %}
+  {% assign stats_url = site.external_services.github_readme_stats_url | default: 'https://github-stats-extended.vercel.app' %}
   {% for user in site.data.repositories.github_users %}
-    {% include repository/repo_user.liquid username=user %}
+    {% capture card_query %}username={{ user }}&locale=cn&show_icons=true&hide_rank=true{% endcapture %}
+    <div class="repo p-2 text-center">
+      <a href="https://github.com/{{ user }}">
+        <img class="only-light w-100" alt="{{ user }}" src="{{ stats_url }}/api/?{{ card_query }}&theme={{ site.repo_theme_light }}" onerror="this.closest('.repo').style.display='none'">
+        <img class="only-dark w-100" alt="{{ user }}" src="{{ stats_url }}/api/?{{ card_query }}&theme={{ site.repo_theme_dark }}" onerror="this.closest('.repo').style.display='none'">
+      </a>
+    </div>
   {% endfor %}
 </div>
 

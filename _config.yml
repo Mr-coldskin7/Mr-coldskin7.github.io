@@ -6,14 +6,14 @@ title: leesanyee # the website title (if blank, full name will be used instead)
 first_name: Lee
 last_name: SanYee
 contact_note: >
-  You can even add a little note about which of these is the best way to reach you.
+  欢迎通过 GitHub 交流，或订阅 RSS 获取更新。
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   LeeSanYee 的技术博客，记录学习笔记与思考。
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: blog, ml, nlp, cpp, linux # add your own keywords or leave empty
-lang: zh # the language of your site (for example: en, fr, cn, ru, etc.)
+lang: zh-cn # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: icon.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
 
@@ -28,7 +28,7 @@ back_to_top: true # set to false to disable the back to top button
 # -----------------------------------------------------------------------------
 
 # repo color theme
-repo_theme_light: default # https://github.com/stats-organization/github-stats-extended/blob/master/packages/core/src/themes/README.md
+repo_theme_light: graywhite # https://github.com/stats-organization/github-stats-extended/blob/master/packages/core/src/themes/README.md
 repo_theme_dark: dark # https://github.com/stats-organization/github-stats-extended/blob/master/packages/core/src/themes/README.md
 # Off by default: addresses are then split at build time so the HTML contains no
 # `user@host` and no `mailto:` for harvesters to scrape, and clicking one copies
@@ -94,14 +94,14 @@ al_folio:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 search_enabled: true
 socials_in_search: true
 posts_in_search: true
 bib_search: true
 
 # Dimensions
-max_width: 930px
+max_width: 1080px
 
 # -----------------------------------------------------------------------------
 # Open Graph & Schema.org
@@ -151,15 +151,15 @@ related_blog_posts:
 # Follow instructions on https://giscus.app/ to setup for your repo to fill out the information below.
 giscus:
   repo: Mr-coldskin7/Mr-coldskin7.github.io
-  repo_id: R_kgDONx3iVw
+  repo_id: R_kgDOTvqtzQ
   category: Announcements
-  category_id: DIC_kwDONx3iV84C-J1X
+  category_id: DIC_kwDOTvqtzc4DM84f
   mapping: pathname # identify discussions by post pathname
   strict: 0
   reactions_enabled: 1 # enable (1) or disable (0) emoji reactions
   input_position: bottom # whether to display input form below (bottom) or above (top) the comments
-  dark_theme: dark # name of the dark color scheme (preferred works well with al-folio dark mode)
-  light_theme: light # name of the light color scheme (preferred works well with al-folio light mode)
+  dark_theme: transparent_dark # name of the dark color scheme (preferred works well with al-folio dark mode)
+  light_theme: noborder_light # name of the light color scheme (preferred works well with al-folio light mode)
   emit_metadata: 0
   lang: zh-CN
 
@@ -543,7 +543,7 @@ third_party_libraries:
     version: "5.5.0"
   google_fonts:
     url:
-      fonts: "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
+      fonts: "https://fonts.googleapis.com/css2?family=Geist:wght@300..900&family=Geist+Mono:wght@400..800&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..400&family=Material+Icons&display=swap"
   highlightjs:
     integrity:
       css:

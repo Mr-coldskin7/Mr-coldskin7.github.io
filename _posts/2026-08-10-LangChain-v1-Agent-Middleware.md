@@ -5,6 +5,7 @@ date: 2026-08-10 15:50:00 +0800
 categories: [agent]
 tags: [agent, langchain, middleware, hook, agent-loop]
 description: LangChain v1 中间件机制详解——Agent 核心循环前后的 hooks, 控制输入输出、工具调用、消息摘要与修剪。
+giscus_comments: true
 ---
 
 # LangChain v1 Agent Middleware 笔记

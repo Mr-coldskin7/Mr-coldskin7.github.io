@@ -5,6 +5,7 @@ date: 2026-10-07 19:50:00 +0800
 categories: [Agent]
 tags: [agent, evaluation, evals, rubric, benchmark, golden-dataset, bad-case, tracing, online-monitoring]
 description: 美团图灵 Agent 评测团队两篇博客的研读笔记，重点记录如何从零构建 Agent 评测集：Task 三元组、Rubric 二元化、端到端/过程分层、黄金集/错题集与 Case 挖掘飞轮。
+giscus_comments: true
 ---
 
 # Agent 评测体系与评测集构建——美团《评测漫谈》+《评测白皮书 01》笔记

@@ -5,6 +5,7 @@ date: 2026-08-10 15:36:52 +0800
 categories: [agent]
 tags: [agent, langgraph, checkpoint, memory, durable-execution]
 description: LangGraph checkpoint 机制深挖——每步 state 快照 + WAL 耐久执行, thread_id 定位会话, checkpoint_id 定位步骤。
+giscus_comments: true
 ---
 
 # LangGraph Checkpoint 详解

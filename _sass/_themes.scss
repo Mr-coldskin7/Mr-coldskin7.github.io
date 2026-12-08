@@ -1,30 +1,44 @@
 /*******************************************************************************
  * Themes - local override
  * Copied from al_folio_core gem, then customized:
- *   - Light theme color switched to pink
- *   - Footer colors swapped between light and dark modes
- *   - Site-wide font changed to Times New Roman
+ *   - Black & grey palette: light grey (light) / near-black (dark), neutral accents
+ *   - Typography & component styling lives in _griffin.scss
  ******************************************************************************/
 @use "variables" as v;
 @use "sass:color";
 
 :root {
   color-scheme: light;
-  --global-bg-color: #{v.$white-color};
-  --global-code-bg-color: #{v.$code-bg-color-light};
-  --global-text-color: #{v.$black-color};
-  --global-text-color-light: #{v.$grey-color};
-  --global-theme-color: #{v.$pink-color};
-  --global-hover-color: #{v.$pink-color};
-  --global-hover-text-color: #{v.$white-color};
-  /* Footer colors swapped: light now uses the dark-mode footer palette */
-  --global-footer-bg-color: #{v.$grey-color-light};
-  --global-footer-text-color: #{v.$grey-color-dark};
-  --global-footer-link-color: #{v.$black-color};
-  --global-distill-app-color: #{v.$grey-color};
-  --global-divider-color: rgba(0, 0, 0, 0.1);
-  --global-card-bg-color: #{v.$white-color};
-  --global-highlight-color: #{v.$red-color-dark};
+  --global-bg-color: #efefef;
+  --global-code-bg-color: #e4e4e4;
+  --global-text-color: #2b2b2b;
+  --global-text-color-light: #707070;
+  --global-theme-color: #0a0a0a;
+  --global-hover-color: #0a0a0a;
+  --global-hover-text-color: #f5f5f5;
+  --global-footer-bg-color: #e6e6e6;
+  --global-footer-text-color: #707070;
+  --global-footer-link-color: #0c0c0b;
+  --global-distill-app-color: #707070;
+  --global-divider-color: rgba(0, 0, 0, 0.14);
+  --global-card-bg-color: #f7f7f7;
+  --global-highlight-color: #0a0a0a;
+  /* Griffin extras */
+  --g-heading-color: #0a0a0a;
+  --g-surface: #e4e4e4;
+  --g-line: rgba(0, 0, 0, 0.15);
+  --g-line-strong: rgba(0, 0, 0, 0.3);
+  --g-pill-bg: #0a0a0a;
+  --g-pill-text: #f5f5f5;
+  --g-accent: #0a0a0a;
+  --g-accent-soft: #8a8a8a;
+  --g-ascii-dim: rgba(0, 0, 0, 0.14);
+  --g-ascii-mid: rgba(0, 0, 0, 0.34);
+  --g-ascii-hi: #0a0a0a;
+  --g-glow: 22, 163, 74; /* butterfly glow (rgb) */
+  --g-wing: #14532d; /* butterfly wing outline: deep green */
+  --g-wing-edge: #166534;
+  --g-nav-bg: rgba(239, 239, 239, 0.8);
   --global-back-to-top-bg-color: rgba(
     #{color.channel(v.$black-color, "red", v.$space: rgb)},
     #{color.channel(v.$black-color, "green", v.$space: rgb)},
@@ -81,20 +95,36 @@
 
 html[data-theme="dark"] {
   color-scheme: dark;
-  --global-bg-color: #{v.$grey-color-dark};
-  --global-code-bg-color: #{v.$code-bg-color-dark};
-  --global-text-color: #{v.$grey-color-light};
-  --global-text-color-light: #{v.$grey-color};
-  --global-theme-color: #{v.$cyan-color};
-  --global-hover-color: #{v.$cyan-color};
-  --global-hover-text-color: #{v.$white-color};
-  /* Footer colors swapped: dark now uses the light-mode footer palette */
-  --global-footer-bg-color: #{v.$grey-color-dark};
-  --global-footer-text-color: #{v.$grey-color-light};
-  --global-footer-link-color: #{v.$white-color};
-  --global-distill-app-color: #{v.$grey-color-light};
-  --global-divider-color: #424246;
-  --global-card-bg-color: #{v.$grey-900};
+  --global-bg-color: #0a0a0a;
+  --global-code-bg-color: #151515;
+  --global-text-color: #cfcfcf;
+  --global-text-color-light: #8c8c8c;
+  --global-theme-color: #ffffff;
+  --global-hover-color: #ffffff;
+  --global-hover-text-color: #0a0a0a;
+  --global-footer-bg-color: #0a0a0a;
+  --global-footer-text-color: #8c8c8c;
+  --global-footer-link-color: #f2f2f2;
+  --global-distill-app-color: #8c8c8c;
+  --global-divider-color: rgba(255, 255, 255, 0.12);
+  --global-card-bg-color: #171717;
+  --global-highlight-color: #ffffff;
+  /* Griffin extras */
+  --g-heading-color: #f2f2f2;
+  --g-surface: #171717;
+  --g-line: rgba(255, 255, 255, 0.13);
+  --g-line-strong: rgba(255, 255, 255, 0.28);
+  --g-pill-bg: #e8e8e8;
+  --g-pill-text: #0a0a0a;
+  --g-accent: #ffffff;
+  --g-accent-soft: #6e6e6e;
+  --g-ascii-dim: rgba(255, 255, 255, 0.12);
+  --g-ascii-mid: rgba(255, 255, 255, 0.34);
+  --g-ascii-hi: #f2f2f2;
+  --g-glow: 92, 255, 160; /* butterfly glow (rgb) */
+  --g-wing: #1f8f4e; /* butterfly wing outline: deep green */
+  --g-wing-edge: #157040;
+  --g-nav-bg: rgba(10, 10, 10, 0.78);
   --global-back-to-top-bg-color: rgba(
     #{color.channel(v.$white-color, "red", v.$space: rgb)},
     #{color.channel(v.$white-color, "green", v.$space: rgb)},
@@ -211,15 +241,4 @@ html[data-theme-setting="light"] {
 
 #light-toggle:hover .fa-half-sun-moon::after {
   color: var(--global-theme-color);
-}
-
-/* Site-wide font override */
-body,
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  font-family: "Times New Roman", Times, serif !important;
 }
